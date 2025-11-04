@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computação em Nuvem: Uma Visão Abrangente</title>
+    <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Computação em Nuvem</h1>
+            <p class="subtitle">Uma análise abrangente sobre os princípios, tecnologias e desafios que constituem a computação em nuvem moderna</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="nav-container">
+            <button class="nav-btn active" data-target="intro">Introdução</button>
+            <button class="nav-btn" data-target="architecture">Arquitetura</button>
+            <button class="nav-btn" data-target="networks">Engenharia de Redes</button>
+            <button class="nav-btn" data-target="iot">IoT & Edge Computing</button>
+            <button class="nav-btn" data-target="platforms">Plataformas</button>
+            <button class="nav-btn" data-target="security">Segurança</button>
+            <button class="nav-btn" data-target="virtualization">Virtualização</button>
+            <button class="nav-btn" data-target="conclusion">Conclusão</button>
+        </div>
+        
+        <!-- Seção de Introdução -->
+        <section id="intro" class="content-section active">
+            <h2>Introdução e Objetivos</h2>
+            
+            <div class="visual-element">
+                A computação em nuvem: mais que uma tecnologia, um paradigma que redefine a TI
+            </div>
+            
+            <p>A computação em nuvem representa uma mudança fundamental no modelo de provisionamento de recursos de TI, substituindo o tradicional modelo "on-premise" por serviços sob demanda.</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Objetivo Geral</h4>
+                    <p>Realizar uma investigação comprehensiva e interdisciplinar sobre os princípios, tecnologias e desafios da computação em nuvem, demonstrando as sinergias entre eles.</p>
+                </div>
+                <div class="card">
+                    <h4>Abordagem</h4>
+                    <p>Análise anatômica dos componentes críticos e inter-relacionados da nuvem, desde a arquitetura até a segurança e conformidade.</p>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Destaque:</strong> Este trabalho vai além da definição básica, explorando as interconexões entre arquitetura, redes, IoT, plataformas, segurança e virtualização.</p>
+            </div>
+        </section>
+        
+        <!-- Seção de Arquitetura -->
+        <section id="architecture" class="content-section">
+            <h2>Arquitetura de Cloud Computing</h2>
+            
+            <p>A arquitetura de nuvem é estruturada em torno de dois eixos principais: Modelos de Serviço e Modelos de Implantação.</p>
+            
+            <h3>Modelos de Serviço</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>IaaS (Infraestrutura como Serviço)</h4>
+                    <p>Oferece recursos de infraestrutura virtualizados: servidores, armazenamento, redes. O cliente controla o SO e aplicações.</p>
+                    <p><strong>Exemplo:</strong> AWS EC2, Azure Virtual Machines</p>
+                </div>
+                <div class="card">
+                    <h4>PaaS (Plataforma como Serviço)</h4>
+                    <p>Ambiente para desenvolvimento e deploy de aplicações. O provedor gerencia a infraestrutura subjacente.</p>
+                    <p><strong>Exemplo:</strong> Google App Engine, Heroku</p>
+                </div>
+                <div class="card">
+                    <h4>SaaS (Software como Serviço)</h4>
+                    <p>Aplicativo completo acessível via navegador. O usuário não gerencia nenhum aspecto da infraestrutura.</p>
+                    <p><strong>Exemplo:</strong> Microsoft 365, Salesforce</p>
+                </div>
+            </div>
+            
+            <h3>Modelos de Implantação</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Nuvem Pública</h4>
+                    <p>Recursos de propriedade de provedor terceirizado, entregues via Internet. Maior economia de escala.</p>
+                </div>
+                <div class="card">
+                    <h4>Nuvem Privada</h4>
+                    <p>Infraestrutura para uso exclusivo de uma organização. Maior controle e segurança.</p>
+                </div>
+                <div class="card">
+                    <h4>Nuvem Híbrida</h4>
+                    <p>Combina nuvens pública e privada, permitindo portabilidade de dados e aplicações.</p>
+                </div>
+            </div>
+            
+            <div class="interactive-element">
+                <h4>Comparativo: Responsabilidades nos Modelos de Serviço <span>+</span></h4>
+                <div class="interactive-content">
+                    <table class="comparison-table">
+                        <tr>
+                            <th>Responsabilidade</th>
+                            <th>IaaS</th>
+                            <th>PaaS</th>
+                            <th>SaaS</th>
+                        </tr>
+                        <tr>
+                            <td>Aplicações</td>
+                            <td>Cliente</td>
+                            <td>Cliente</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Dados</td>
+                            <td>Cliente</td>
+                            <td>Cliente</td>
+                            <td>Cliente/Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Runtime</td>
+                            <td>Cliente</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Middleware</td>
+                            <td>Cliente</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Sistema Operacional</td>
+                            <td>Cliente</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Virtualização</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Servidores</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Armazenamento</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                        <tr>
+                            <td>Redes</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                            <td>Provedor</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Engenharia de Redes -->
+        <section id="networks" class="content-section">
+            <h2>Engenharia de Redes para Cloud Computing</h2>
+            
+            <p>A rede é o sistema nervoso central da nuvem, sendo crítica para performance, disponibilidade e segurança.</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Virtualização de Rede</h4>
+                    <p>VPCs (Virtual Private Cloud) e VNets (Virtual Networks) permitem criar redes lógicas e isoladas dentro da nuvem do provedor.</p>
+                </div>
+                <div class="card">
+                    <h4>Conectividade Híbrida</h4>
+                    <p>Conexões dedicadas (AWS Direct Connect, Azure ExpressRoute) conectam redes locais às VPCs de forma segura e de alta performance.</p>
+                </div>
+                <div class="card">
+                    <h4>Segurança de Rede</h4>
+                    <p>Implementada em múltiplas camadas: Security Groups, Network ACLs, Web Application Firewalls (WAF).</p>
+                </div>
+            </div>
+            
+            <div class="visual-element">
+                Arquitetura de Rede em Nuvem: Conectividade Global com Segurança em Múltiplas Camadas
+            </div>
+            
+            <h3>Otimização de Entrega de Conteúdo</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Content Delivery Networks (CDNs)</h4>
+                    <p>Distribuem conteúdo para localizações geograficamente próximas aos usuários finais, reduzindo latência.</p>
+                </div>
+                <div class="card">
+                    <h4>Global Accelerators</h4>
+                    <p>Serviços que utilizam a rede global do provedor para otimizar o roteamento e melhorar a performance de aplicações.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de IoT e Edge Computing -->
+        <section id="iot" class="content-section">
+            <h2>IoT e Edge Computing</h2>
+            
+            <p>A Internet das Coisas (IoT) gera um volume massivo de dados, desafiando os modelos centralizados de processamento.</p>
+            
+            <div class="visual-element">
+                Arquitetura IoT: Dispositivos → Gateway/Borda → Nuvem
+            </div>
+            
+            <h3>Arquitetura de uma Solução IoT na Nuvem</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>1. Dispositivos/Sensores</h4>
+                    <p>Coletam dados do ambiente físico.</p>
+                </div>
+                <div class="card">
+                    <h4>2. Gateway</h4>
+                    <p>Agrega dados e pode realizar pré-processamento (Edge Computing).</p>
+                </div>
+                <div class="card">
+                    <h4>3. Plataforma de Conectividade</h4>
+                    <p>Serviços como AWS IoT Core, Azure IoT Hub gerenciam comunicação com milhões de dispositivos.</p>
+                </div>
+                <div class="card">
+                    <h4>4. Backend na Nuvem</h4>
+                    <p>Processamento de dados em larga escala, analytics, machine learning e armazenamento.</p>
+                </div>
+            </div>
+            
+            <h3>Edge Computing vs. Cloud Computing para IoT</h3>
+            
+            <div class="interactive-element">
+                <h4>Por que Edge Computing? <span>+</span></h4>
+                <div class="interactive-content">
+                    <div class="card-container">
+                        <div class="card">
+                            <h4>Resposta em Tempo Real</h4>
+                            <p>Para aplicações críticas como carros autônomos ou controle industrial.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Redução de Custo de Banda</h4>
+                            <p>Menos dados trafegam pela rede.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Confiabilidade</h4>
+                            <p>Funciona mesmo com intermitência de conectividade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Plataformas -->
+        <section id="platforms" class="content-section">
+            <h2>Plataformas e Implementação</h2>
+            
+            <p>O mercado é dominado por três "hyperscalers", cada um com suas forças estratégicas.</p>
+            
+            <h3>Análise Comparativa das Principais Plataformas</h3>
+            
+            <table class="comparison-table">
+                <tr>
+                    <th>Plataforma</th>
+                    <th>Posicionamento</th>
+                    <th>Forças Principais</th>
+                    <th>Público-Alvo</th>
+                </tr>
+                <tr>
+                    <td>AWS</td>
+                    <td>Líder de mercado</td>
+                    <td>Catálogo mais vasto e maduro, inovação constante</td>
+                    <td>Startups e empresas estabelecidas</td>
+                </tr>
+                <tr>
+                    <td>Azure</td>
+                    <td>Integração Microsoft</td>
+                    <td>Ecossistema Microsoft, nuvem híbrida</td>
+                    <td>Empresas com stack Microsoft</td>
+                </tr>
+                <tr>
+                    <td>Google Cloud</td>
+                    <td>Excelência em dados</td>
+                    <td>Big Data, machine learning, Kubernetes</td>
+                    <td>Empresas orientadas a dados</td>
+                </tr>
+            </table>
+            
+            <h3>Metodologias de Implementação</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Infraestrutura como Código (IaC)</h4>
+                    <p>Prática de gerenciar infraestrutura através de arquivos de definição (código).</p>
+                    <p><strong>Ferramentas:</strong> Terraform, AWS CloudFormation</p>
+                </div>
+                <div class="card">
+                    <h4>CLI (Command Line Interface)</h4>
+                    <p>Interface de linha de comando para interagir com serviços de nuvem.</p>
+                </div>
+                <div class="card">
+                    <h4>Modelos de Precificação</h4>
+                    <p>Pay-as-you-go, spot instances, reservas para otimização de custos.</p>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Destaque:</strong> A adoção de IaC não é uma mera conveniência, mas um pré-requisito para se atingir confiabilidade, auditoria, segurança e velocidade verdadeiras na nuvem.</p>
+            </div>
+        </section>
+        
+        <!-- Seção de Segurança -->
+        <section id="security" class="content-section">
+            <h2>Segurança e Compliance</h2>
+            
+            <p>A segurança na nuvem é um modelo de responsabilidade compartilhada entre provedor e cliente.</p>
+            
+            <div class="visual-element">
+                Modelo de Responsabilidade Compartilhada: Provedor (Segurança DA nuvem) vs. Cliente (Segurança NA nuvem)
+            </div>
+            
+            <h3>Controles de Segurança Fundamentais</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Gerenciamento de Identidade e Acesso (IAM)</h4>
+                    <p>Define quem tem acesso a quais recursos e quais ações podem ser realizadas. Princípio do privilégio mínimo.</p>
+                </div>
+                <div class="card">
+                    <h4>Criptografia</h4>
+                    <p>Dados criptografados em trânsito (TLS/SSL) e em repouso (chaves gerenciadas).</p>
+                </div>
+                <div class="card">
+                    <h4>Monitoramento e Auditoria</h4>
+                    <p>Serviços como AWS CloudTrail e Azure Monitor registram toda a atividade para auditoria.</p>
+                </div>
+            </div>
+            
+            <h3>Conformidade (Compliance)</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>LGPD</h4>
+                    <p>Lei Geral de Proteção de Dados exige medidas para proteger dados pessoais. Responsabilidade final é do controlador (cliente).</p>
+                </div>
+                <div class="card">
+                    <h4>ISO/IEC 27001</h4>
+                    <p>Norma internacional para Sistemas de Gestão de Segurança da Informação.</p>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Importante:</strong> A maioria dos incidentes de segurança na nuvem não se deve a falhas da infraestrutura do provedor, mas a más configurações dos clientes, especialmente em serviços de IAM e Security Groups.</p>
+            </div>
+        </section>
+        
+        <!-- Seção de Virtualização -->
+        <section id="virtualization" class="content-section">
+            <h2>Tecnologias de Virtualização de Servidores</h2>
+            
+            <p>A virtualização é a tecnologia fundamental que permite a existência da cloud computing, ao abstrair recursos de hardware físico.</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Hypervisor</h4>
+                    <p>Software que cria e executa máquinas virtuais.</p>
+                    <p><strong>Tipo 1 (Bare-Metal):</strong> Executa diretamente sobre o hardware (VMware ESXi, Hyper-V)</p>
+                    <p><strong>Tipo 2 (Hosted):</strong> Executa como aplicação sobre SO hospedeiro (VirtualBox, VMware Workstation)</p>
+                </div>
+                <div class="card">
+                    <h4>Máquinas Virtuais (VMs)</h4>
+                    <p>Emulações de computador físico, cada uma com seu próprio SO convidado.</p>
+                </div>
+                <div class="card">
+                    <h4>Contêineres</h4>
+                    <p>Virtualização mais leve que abstrai o SO, não o hardware. Compartilham o kernel do SO host.</p>
+                    <p><strong>Exemplo:</strong> Docker</p>
+                </div>
+            </div>
+            
+            <h3>Evolução: VMs → Contêineres → Orquestração</h3>
+            
+            <div class="interactive-element">
+                <h4>Comparativo: VMs vs. Contêineres <span>+</span></h4>
+                <div class="interactive-content">
+                    <table class="comparison-table">
+                        <tr>
+                            <th>Característica</th>
+                            <th>Máquinas Virtuais (VMs)</th>
+                            <th>Contêineres</th>
+                        </tr>
+                        <tr>
+                            <td>Nível de abstração</td>
+                            <td>Hardware</td>
+                            <td>Sistema Operacional</td>
+                        </tr>
+                        <tr>
+                            <td>Tamanho</td>
+                            <td>GBs</td>
+                            <td>MBs</td>
+                        </tr>
+                        <tr>
+                            <td>Tempo de inicialização</td>
+                            <td>Minutos</td>
+                            <td>Segundos</td>
+                        </tr>
+                        <tr>
+                            <td>Densidade</td>
+                            <td>Baixa</td>
+                            <td>Alta</td>
+                        </tr>
+                        <tr>
+                            <td>Portabilidade</td>
+                            <td>Limitada</td>
+                            <td>Alta</td>
+                        </tr>
+                        <tr>
+                            <td>Isolamento</td>
+                            <td>Forte</td>
+                            <td>Moderado</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <h3>Orquestração de Contêineres</h3>
+            
+            <p>Ferramentas como Kubernetes automatizam a implantação, escalonamento e gestão de aplicações em contêineres, tornando-se o "sistema operacional" para a nuvem nativa (cloud-native).</p>
+        </section>
+        
+        <!-- Seção de Conclusão -->
+        <section id="conclusion" class="content-section">
+            <h2>Conclusões e Visão Sistêmica</h2>
+            
+            <div class="visual-element">
+                Conclusão: A nuvem é um ecossistema dinâmico onde a inovação em uma área provoca avanços em cadeia em outras
+            </div>
+            
+            <h3>Síntese das Principais Conclusões</h3>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Virtualização como Alicerce</h4>
+                    <p>A evolução de VMs para contêineres e orquestração define o futuro do desenvolvimento de aplicações.</p>
+                </div>
+                <div class="card">
+                    <h4>Responsabilidade Compartilhada</h4>
+                    <p>O conceito mais crítico e mal compreendido - a segurança na nuvem é majoritariamente responsabilidade do cliente.</p>
+                </div>
+                <div class="card">
+                    <h4>Convergência IoT-Edge-Cloud</h4>
+                    <p>Arquitetura híbrida em camadas onde borda e nuvem atuam em conjunto.</p>
+                </div>
+            </div>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h4>Consolidação do Mercado</h4>
+                    <p>AWS, Azure e GCP com estratégias de diferenciação distintas, influenciando a escolha além de aspectos técnicos.</p>
+                </div>
+                <div class="card">
+                    <h4>IaC como Fundação</h4>
+                    <p>Prática que eleva a maturidade no uso da nuvem para "engenharia de sistemas".</p>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Visão Sistêmica:</strong> A compreensão das interligações entre os componentes (como uma política de IAM afeta o acesso a dados de IoT através de redes) é que permite o projeto de soluções verdadeiramente eficazes, seguras e econômicas.</p>
+            </div>
+            
+            <h3>Trabalho em Equipe e Desenvolvimento de Habilidades</h3>
+            
+            <p>O trabalho em dupla permitiu o desenvolvimento tangível de habilidades de pesquisa em fontes técnicas, redação de relatórios complexos, gestão de tempo e colaboração eficaz.</p>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Apresentação baseada no relatório técnico sobre Computação em Nuvem</p>
+            <p>Desenvolvido para fins acadêmicos</p>
+        </div>
+    </footer>
+
+    <script src="index.js" defer></script>
+</body>
+</html>
